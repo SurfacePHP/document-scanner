@@ -1,6 +1,6 @@
 {
     "name": "surfacephp/document-scanner",
-    "description": "Android ML Kit document scanning with optional Latin text recognition",
+    "description": "Document scanning with optional OCR via Android ML Kit and iOS VisionKit",
     "license": "MIT",
     "require": {
         "php": "^8.4",
@@ -14,6 +14,10 @@
     "extra": {
         "surfacephp": {
             "plugin": "document_scanner",
+            "ios": {
+                "frameworks": ["VisionKit", "Vision", "ImageIO", "CoreGraphics"],
+                "infoPlist": {"NSCameraUsageDescription": "Use the camera to scan documents you choose."}
+            },
             "android": {
                 "class": "dev.surfacephp.plugins.documentscanner.DocumentScanner",
                 "sources": "android",
