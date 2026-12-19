@@ -1,0 +1,30 @@
+{
+    "name": "surfacephp/document-scanner",
+    "description": "Android ML Kit document scanning with optional Latin text recognition",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4",
+        "surfacephp/surface": ">=0.5.0 <2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Surface\\DocumentScanner\\": "src/"
+        }
+    },
+    "extra": {
+        "surfacephp": {
+            "plugin": "document_scanner",
+            "android": {
+                "class": "dev.surfacephp.plugins.documentscanner.DocumentScanner",
+                "sources": "android",
+                "maven": [
+                    "com.google.android.gms:play-services-mlkit-document-scanner:16.0.0",
+                    "com.google.mlkit:text-recognition:16.0.1"
+                ]
+            }
+        }
+    },
+    "scripts": {
+        "test": "@php tests/contract.php"
+    }
+}
