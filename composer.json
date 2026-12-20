@@ -1,6 +1,7 @@
 {
     "name": "surfacephp/document-scanner",
     "description": "Document scanning with optional OCR via Android ML Kit and iOS VisionKit",
+    "type": "library",
     "license": "MIT",
     "require": {
         "php": "^8.4",
