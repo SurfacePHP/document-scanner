@@ -15,6 +15,7 @@
     "extra": {
         "surfacephp": {
             "plugin": "document_scanner",
+            "desktopPlatforms": [],
             "ios": {
                 "frameworks": ["VisionKit", "Vision", "ImageIO", "CoreGraphics"],
                 "infoPlist": {"NSCameraUsageDescription": "Use the camera to scan documents you choose."}
